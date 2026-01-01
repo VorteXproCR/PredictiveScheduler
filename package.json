@@ -1,0 +1,29 @@
+{
+  "name": "spotmies",
+  "version": "1.0.0",
+  "description": "AI-Powered Content Scheduling & Analytics Platform",
+  "main": "server/index.js",
+  "scripts": {
+    "install:all": "npm install && cd client && npm install && cd ../server && npm install",
+    "dev": "concurrently \"npm run server\" \"npm run client\"",
+    "server": "cd server && npm run dev",
+    "client": "cd client && npm start",
+    "seed": "cd server && node utils/sampleData.js",
+    "start": "cd server && node index.js",
+    "build": "cd client && npm run build"
+  },
+  "keywords": [
+    "content-scheduling",
+    "analytics",
+    "ai",
+    "react",
+    "node",
+    "mongodb"
+  ],
+  "author": "",
+  "license": "MIT",
+  "devDependencies": {
+    "concurrently": "^8.2.2"
+  }
+}
+

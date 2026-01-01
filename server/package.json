@@ -1,0 +1,24 @@
+{
+  "name": "spotmies-server",
+  "version": "1.0.0",
+  "description": "Backend API for SpotMies - AI Content Scheduling Platform",
+  "main": "index.js",
+  "scripts": {
+    "start": "node index.js",
+    "dev": "nodemon index.js",
+    "seed": "node utils/sampleData.js"
+  },
+  "dependencies": {
+    "cors": "^2.8.5",
+    "dotenv": "^16.3.1",
+    "express": "^4.18.2",
+    "mongoose": "^8.0.3",
+    "openai": "^4.24.1",
+    "@anthropic-ai/sdk": "^0.6.2",
+    "csv-writer": "^1.6.0"
+  },
+  "devDependencies": {
+    "nodemon": "^3.0.2"
+  }
+}
+
